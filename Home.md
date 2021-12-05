@@ -1,3 +1,5 @@
+
+
 Welcome to the Mobile-ICP13 wiki!
 
 # Objective
@@ -10,3 +12,11 @@ Welcome to the Mobile-ICP13 wiki!
 * Then the user clicks on the mic button to say, “My name is” + name
 * Extract the name of the user and then save it as editor level
 # Output
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP13/blob/main/screenshots_ICP13/Screen%20Shot%202021-12-04%20at%207.14.28%20PM%207.22.10%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP13/blob/main/screenshots_ICP13/Screen%20Shot%202021-12-04%20at%207.17.19%20PM%207.22.10%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP13/blob/main/screenshots_ICP13/Screen%20Shot%202021-12-04%20at%207.17.30%20PM%207.22.14%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP13/blob/main/screenshots_ICP13/Screen%20Shot%202021-12-04%20at%207.17.30%20PM%207.22.14%20PM.png)
