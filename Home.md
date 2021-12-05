@@ -1,8 +1,8 @@
 Welcome to the Mobile-ICP13 wiki!
 
-### # Objective
+# Objective
 * Understanding Speech to Text and Text to Speech
-### # # Approach
+ # Approach
 * Using the layout given in second use case speech to text
 * As soon as the app opens it should say hello
 * Then the user clicks on the mic button to say hello
