@@ -2,6 +2,10 @@
 
 Welcome to the Mobile-ICP13 wiki!
 
+* Name:Rithin Paul Reddy Kalluru Id:16306257 Mail:rkp4b@umsystem.edu
+
+Partner name: * Sri Harsha Tipparaju Id:16314182 Mail:htnfb@umsystem.edu
+
 # Objective
 * Understanding Speech to Text and Text to Speech
  # Approach
@@ -19,4 +23,14 @@ Welcome to the Mobile-ICP13 wiki!
 
 ![](https://github.com/RithinPaul-Stack/Mobile-ICP13/blob/main/screenshots_ICP13/Screen%20Shot%202021-12-04%20at%207.17.30%20PM%207.22.14%20PM.png)
 
-![](https://github.com/RithinPaul-Stack/Mobile-ICP13/blob/main/screenshots_ICP13/Screen%20Shot%202021-12-04%20at%207.17.30%20PM%207.22.14%20PM.png)
+![](https://github.com/RithinPaul-Stack/Mobile-ICP13/blob/main/screenshots_ICP13/Screen%20Shot%202021-12-04%20at%207.17.41%20PM%207.22.14%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP13/blob/main/screenshots_ICP13/Screen%20Shot%202021-12-04%20at%207.17.50%20PM%207.22.14%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP13/blob/main/screenshots_ICP13/Screen%20Shot%202021-12-04%20at%207.17.58%20PM%207.22.10%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP13/blob/main/screenshots_ICP13/Screen%20Shot%202021-12-04%20at%207.19.17%20PM%207.22.10%20PM.png)
+
+ICP Video Report: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c3f02765-1521-4492-ae49-adf50027bb0e
+
+ICP Source code:
